@@ -36,7 +36,12 @@
 		component: './RandomUser',
 		icon: 'ArrowsAltOutlined',
 	},
-
+	{
+		path: '/employee',
+		name: 'Quản lý nhân viên',
+		component: '@/pages/employee/index', // Dùng @ thay cho ./
+		icon: 'TeamOutlined',
+	},
 	// DANH MUC HE THONG
 	// {
 	// 	name: 'DanhMuc',
